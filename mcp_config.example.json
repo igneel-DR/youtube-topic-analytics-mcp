@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "youtube-topic-analytics": {
+      "command": "python",
+      "args": [
+        "C:/Users/bleus/OneDrive/Desktop/topic-analytics/backend/mcp_server.py"
+      ],
+      "env": {
+        "SQLITE_DB_PATH": "C:/Users/bleus/OneDrive/Desktop/topic-analytics/data/topic_analytics.db",
+        "TMP_AUDIO_DIR": "C:/Users/bleus/OneDrive/Desktop/topic-analytics/data/tmp_audio",
+        "STT_PROVIDER": "faster_whisper",
+        "LOG_LEVEL": "INFO"
+      }
+    }
+  }
+}
